@@ -11,6 +11,7 @@
 
 </div>
 
+## 🌸 About Me
 ---
 - 🎓 CS Graduate — LDRP Institute of Technology & Research (CGPA 8.11)
 - ☁️ Hands-on with AWS, IBM Cloud & Microsoft Azure
@@ -77,4 +78,4 @@
 *Build. Automate. Repeat.* ☁️✨
 
 </div>
-## 🌸 About Me
+
